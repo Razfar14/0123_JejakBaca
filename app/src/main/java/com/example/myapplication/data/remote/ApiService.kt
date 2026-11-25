@@ -1,6 +1,6 @@
 package com.example.myapplication.data.remote
 
-import com.example.readtrack.model.*
+import com.example.myapplication.model.*
 import retrofit2.Response
 import retrofit2.http.*
 

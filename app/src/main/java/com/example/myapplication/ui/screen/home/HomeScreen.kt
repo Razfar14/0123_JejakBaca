@@ -14,9 +14,9 @@ import androidx.compose.ui.Modifier
 import androidx.compose.ui.text.font.FontWeight
 import androidx.compose.ui.text.style.TextOverflow
 import androidx.compose.ui.unit.dp
-import com.example.readtrack.model.ReadingEntry
-import com.example.readtrack.model.ReadingStatus
-import com.example.readtrack.viewmodel.ReadingViewModel
+import com.example.myapplication.model.ReadingEntry
+import com.example.myapplication.model.ReadingStatus
+import com.example.myapplication.viewmodel.ReadingViewModel
 
 @OptIn(ExperimentalMaterial3Api::class)
 @Composable

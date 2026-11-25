@@ -2,7 +2,7 @@ package com.example.myapplication.viewmodel
 
 import androidx.lifecycle.ViewModel
 import androidx.lifecycle.ViewModelProvider
-import com.example.readtrack.data.repository.ReadingRepository
+import com.example.myapplication.data.repository.ReadingRepository
 
 class AppViewModelFactory(
     private val repository: ReadingRepository

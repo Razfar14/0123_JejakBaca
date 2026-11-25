@@ -1,9 +1,9 @@
 package com.example.myapplication.data.repository
 
 
-import com.example.readtrack.data.local.TokenManager
-import com.example.readtrack.data.remote.ApiService
-import com.example.readtrack.model.*
+import com.example.myapplication.data.local.TokenManager
+import com.example.myapplication.data.remote.ApiService
+import com.example.myapplication.model.*
 import kotlinx.coroutines.delay
 
 class ReadingRepository(

@@ -3,10 +3,10 @@ package com.example.myapplication.viewmodel
 
 import androidx.lifecycle.ViewModel
 import androidx.lifecycle.viewModelScope
-import com.example.readtrack.data.repository.ReadingRepository
-import com.example.readtrack.model.MediaType
-import com.example.readtrack.model.ReadingEntry
-import com.example.readtrack.model.ReadingStatus
+import com.example.myapplication.data.repository.ReadingRepository
+import com.example.myapplication.model.MediaType
+import com.example.myapplication.model.ReadingEntry
+import com.example.myapplication.model.ReadingStatus
 import kotlinx.coroutines.flow.MutableStateFlow
 import kotlinx.coroutines.flow.StateFlow
 import kotlinx.coroutines.flow.asStateFlow

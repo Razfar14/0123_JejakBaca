@@ -8,7 +8,7 @@ import androidx.compose.ui.Alignment
 import androidx.compose.ui.Modifier
 import androidx.compose.ui.text.input.PasswordVisualTransformation
 import androidx.compose.ui.unit.dp
-import com.example.readtrack.data.repository.ReadingRepository
+import com.example.myapplication.data.repository.ReadingRepository
 import kotlinx.coroutines.launch
 
 @Composable
@@ -24,7 +24,7 @@ fun LoginScreen(repository: ReadingRepository) {
         verticalArrangement = Arrangement.Center,
         horizontalAlignment = Alignment.CenterHorizontally
     ) {
-        Text("Masuk ReadTrack", style = MaterialTheme.typography.headlineMedium)
+        Text("Masuk JejakBaca", style = MaterialTheme.typography.headlineMedium)
         Spacer(Modifier.height(20.dp))
 
         OutlinedTextField(

@@ -1,8 +1,7 @@
 package com.example.myapplication.data.remote
 
 import com.example.myapplication.data.local.TokenManager
-import com.example.readtrack.data.local.TokenManager
-import com.example.readtrack.model.RefreshTokenRequest
+import com.example.myapplication.model.RefreshTokenRequest
 import kotlinx.coroutines.runBlocking
 import okhttp3.Authenticator
 import okhttp3.Request

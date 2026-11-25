@@ -16,9 +16,9 @@ import androidx.compose.ui.Modifier
 import androidx.compose.ui.text.font.FontWeight
 import androidx.compose.ui.text.input.KeyboardType
 import androidx.compose.ui.unit.dp
-import com.example.readtrack.model.MediaType
-import com.example.readtrack.model.ReadingStatus
-import com.example.readtrack.viewmodel.ReadingFormViewModel
+import com.example.myapplication.model.MediaType
+import com.example.myapplication.model.ReadingStatus
+import com.example.myapplication.viewmodel.ReadingFormViewModel
 
 @OptIn(ExperimentalMaterial3Api::class, ExperimentalLayoutApi::class)
 @Composable

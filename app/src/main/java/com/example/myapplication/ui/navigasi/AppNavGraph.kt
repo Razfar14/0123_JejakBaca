@@ -11,6 +11,7 @@ import androidx.compose.material.icons.filled.Newspaper
 import androidx.compose.material3.*
 import androidx.compose.runtime.Composable
 import androidx.compose.runtime.getValue
+import androidx.compose.runtime.remember
 import androidx.compose.ui.Alignment
 import androidx.compose.ui.Modifier
 import androidx.lifecycle.viewmodel.compose.viewModel
@@ -18,13 +19,13 @@ import androidx.navigation.NavGraph.Companion.findStartDestination
 import androidx.navigation.NavType
 import androidx.navigation.compose.*
 import androidx.navigation.navArgument
-import com.example.readtrack.data.repository.ReadingRepository
-import com.example.readtrack.ui.screens.auth.LoginScreen
-import com.example.readtrack.ui.screens.home.HomeScreen
-import com.example.readtrack.ui.screens.home.ReadingFormScreen
-import com.example.readtrack.viewmodel.AppViewModelFactory
-import com.example.readtrack.viewmodel.ReadingFormViewModel
-import com.example.readtrack.viewmodel.ReadingViewModel
+import com.example.myapplication.data.repository.ReadingRepository
+import com.example.myapplication.ui.screen.auth.LoginScreen
+import com.example.myapplication.ui.screen.home.HomeScreen
+import com.example.myapplication.ui.screen.home.ReadingFormScreen
+import com.example.myapplication.viewmodel.AppViewModelFactory
+import com.example.myapplication.viewmodel.ReadingFormViewModel
+import com.example.myapplication.viewmodel.ReadingViewModel
 
 @Composable
 fun AppNavGraph(
@@ -32,7 +33,7 @@ fun AppNavGraph(
     isLoggedIn: Boolean
 ) {
     val navController = rememberNavController()
-    val factory = AppViewModelFactory(repository)
+    val factory = remember(repository) { AppViewModelFactory(repository) }
 
     // Jika belum login, langsung tampilkan layar Login
     if (!isLoggedIn) {
