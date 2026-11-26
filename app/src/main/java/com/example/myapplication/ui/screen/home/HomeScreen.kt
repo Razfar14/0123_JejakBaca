@@ -16,12 +16,14 @@ import androidx.compose.ui.text.style.TextOverflow
 import androidx.compose.ui.unit.dp
 import com.example.myapplication.model.ReadingEntry
 import com.example.myapplication.model.ReadingStatus
+import com.example.myapplication.model.User
 import com.example.myapplication.viewmodel.ReadingViewModel
 
 @OptIn(ExperimentalMaterial3Api::class)
 @Composable
 fun HomeScreen(
     viewModel: ReadingViewModel,
+    currentUser: User? = null,
     onAddClick: () -> Unit,
     onItemClick: (String) -> Unit
 ) {
@@ -35,7 +37,18 @@ fun HomeScreen(
     Scaffold(
         topBar = {
             TopAppBar(
-                title = { Text("Riwayat Bacaan") },
+                title = {
+                    Column {
+                        Text("JejakBaca")
+                        currentUser?.let { user ->
+                            Text(
+                                text = "${user.username} • Reader",
+                                style = MaterialTheme.typography.labelSmall,
+                                color = MaterialTheme.colorScheme.onSurfaceVariant
+                            )
+                        }
+                    }
+                },
                 actions = {
                     TextButton(onClick = { viewModel.logout() }) {
                         Text("Keluar")
